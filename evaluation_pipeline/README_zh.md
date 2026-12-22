@@ -62,7 +62,7 @@ mkdir -p "$OUTPUT_DIR"
 | `chat_template_kwargs.enable_thinking` | `false` |
 | 请求超时 | `600 s` |
 
-
+同一条用户消息中先发送图片，再发送任务提示词。使用 vLLM 0.22.0 及以上版本复现时，请沿用这个顺序，与原评测在 vLLM 0.18.0 中实际送入模型的顺序一致。
 
 ## 端到端推理
 

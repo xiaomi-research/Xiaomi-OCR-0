@@ -61,6 +61,8 @@ Primary inference for both approaches uses the following generation parameters:
 | `chat_template_kwargs.enable_thinking` | `false` |
 | Request timeout | 600 seconds |
 
+Send the image before the text prompt in the same user message. When reproducing the benchmarks with vLLM 0.22.0 or later, keep this order to match the order the model saw in the original vLLM 0.18.0 evaluation.
+
 ## End-to-End Inference
 
 Use [`e2e_img2md.py`](e2e_img2md.py) to generate per-page Markdown:
